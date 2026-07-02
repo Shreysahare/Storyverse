@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="StoryVerse - Immersive short stories, horror narratives, alternate endings, and AI-powered storytelling. Enter another universe.">
+  <title>StoryVerse | Enter Another Universe</title>
+  
+  <!-- SEO & OpenGraph Meta Tags -->
+  <meta property="og:title" content="StoryVerse | Enter Another Universe">
+  <meta property="og:description" content="Experience short stories, horror narratives, alternate endings, and AI storytelling in an interactive neon dashboard.">
+  <meta property="og:type" content="website">
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="styles.css?v=4">
+</head>
+<body>
+
+  <!-- Loading Screen Portal -->
+  <div class="loading-screen" id="loading-portal">
+    <div class="loading-logo">STORYVERSE</div>
+    <div class="loading-bar-container">
+      <div class="loading-bar"></div>
+    </div>
+    <div class="loading-text">Calibrating Gravity Fields...</div>
+  </div>
+
+  <!-- Interactive Particle Background Canvas -->
+  <canvas id="particle-canvas"></canvas>
+
+  <!-- Ambient Glowing Blobs -->
+  <div class="cyber-background">
+    <div class="cyber-grid"></div>
+    <div class="glowing-blob blob-1"></div>
+    <div class="glowing-blob blob-2"></div>
+    <div class="glowing-blob blob-3"></div>
+  </div>
+
+  <!-- Floating Navigation Bar -->
+  <nav class="navbar" id="nav-header">
+    <a href="#" class="nav-brand">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+      </svg>
+      STORYVERSE
+    </a>
+    
+    <ul class="nav-links">
+      <li><a href="#trending">Trending</a></li>
+      <li><a href="#categories">Categories</a></li>
+      <li><a href="#timeline">Timeline</a></li>
+      <li><a href="#dashboard">Creator Portal</a></li>
+      <li><a href="#testimonials">Reviews</a></li>
+    </ul>
+    <button class="nav-cta" id="auth-nav-btn">Login</button>
+    <button class="mobile-menu-toggle" aria-label="Toggle Navigation">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero-portal">
+    <div class="hero-content">
+      <div class="hero-tag">
+        <div class="hero-tag-glow"></div>
+        <span>SYSTEM OPERATIONAL // V2.4</span>
+      </div>
+      
+      <h1>Enter Stories That Pull You Into <span class="glow-text">Another Universe</span></h1>
+      
+      <div class="hero-subtitle">
+        <span>Watch</span>
+        <span>Read</span>
+        <span>Create</span>
+        <span>Experience</span>
+      </div>
+
+      <div class="hero-ctas">
+        <a href="#trending" class="btn btn-primary">
+          Start Exploring
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+            <polyline points="12 5 19 12 12 19"></polyline>
+          </svg>
+        </a>
+        <a href="#dashboard" class="btn btn-secondary">
+          Create Story
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 20h9"></path>
+            <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path>
+          </svg>
+        </a>
+      </div>
+    </div>
+
+    <!-- 3D Interactive Floating Cards -->
+    <div class="hero-visual">
+      <div class="hero-card-container">
+        <!-- Floating Card 1 -->
+        <div class="hero-card hero-card-1 glass-panel">
+          <div class="card-art" style="background-image: linear-gradient(135deg, rgba(157, 78, 221, 0.2), rgba(8, 8, 8, 0.9)), url('images/void_shack.png')"></div>
+          <div class="card-content">
+            <div class="card-tag">Horror</div>
+            <h3>The Void Shack</h3>
+            <p>A coordinate that doesn't exist on any satellite maps...</p>
+          </div>
+        </div>
+        
+        <!-- Floating Card 2 -->
+        <div class="hero-card hero-card-2 glass-panel">
+          <div class="card-art" style="background-image: linear-gradient(135deg, rgba(0, 240, 255, 0.2), rgba(8, 8, 8, 0.9)), url('images/neon_abyss.png')"></div>
+          <div class="card-content">
+            <div class="card-tag">Sci-Fi</div>
+            <h3>Neon Abyss</h3>
+            <p>Lara discovers a glitch in the city's virtual reality stream...</p>
+          </div>
+        </div>
+
+        <!-- Floating Card 3 -->
+        <div class="hero-card hero-card-3 glass-panel">
+          <div class="card-art" style="background-image: linear-gradient(135deg, rgba(255, 0, 127, 0.2), rgba(8, 8, 8, 0.9)), url('images/quantum_choice.png')"></div>
+          <div class="card-content">
+            <div class="card-tag">Mystery</div>
+            <h3>Quantum Choice</h3>
+            <p>Every decision changes the galaxy's rendering index...</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Floating Cyber Glyphs -->
+      <div class="floating-element float-icon-1">
+        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#00f0ff" stroke-width="1.5">
+          <polygon points="12 2 22 8.5 22 15.5 12 22 2 15.5 2 8.5"></polygon>
+        </svg>
+      </div>
+      <div class="floating-element float-icon-2">
+        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#9d4edd" stroke-width="1.5">
+          <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+          <path d="M2 17l10 5 10-5"></path>
+        </svg>
+      </div>
+      <div class="floating-element float-icon-3">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ff007f" stroke-width="1.5">
+          <circle cx="12" cy="12" r="10"></circle>
+          <line x1="12" y1="8" x2="12" y2="16"></line>
+          <line x1="8" y1="12" x2="16" y2="12"></line>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trending Stories (Horizontal Cards) -->
+  <section id="trending">
+    <div class="trending-header-row">
+      <div class="section-header">
+        <span class="section-subtitle">LIVE PREVIEWS</span>
+        <h2 class="section-title">Trending <span>Stories</span></h2>
+      </div>
+      <div class="trending-controls">
+        <button class="trend-control-btn btn-prev" aria-label="Previous Stories">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+        </button>
+        <button class="trend-control-btn btn-next" aria-label="Next Stories">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="trending-container">
+      <!-- Story Card 1 -->
+      <div class="trending-card glass-panel">
+        <div class="card-bg-visual" style="background-image: linear-gradient(180deg, transparent 20%, #080808 95%), url('images/void_shack.png')"></div>
+        <span class="trend-badge">#1 TRENDING</span>
+        <div class="trend-meta">
+          <span class="trend-genre">Horror</span>
+          <span class="trend-read-time">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+            4 min read
+          </span>
+        </div>
+        <h3>The Void Shack</h3>
+        <div class="trend-footer">
+          <div class="author">
+            <div class="author-img">CS</div>
+            <span class="author-name">CyberScribe</span>
+          </div>
+          <button class="card-likes" aria-label="Like story">
+            <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+            14.2k
+          </button>
+        </div>
+      </div>
+
+      <!-- Story Card 2 -->
+      <div class="trending-card glass-panel">
+        <div class="card-bg-visual" style="background-image: linear-gradient(180deg, transparent 20%, #080808 95%), url('images/neon_abyss.png')"></div>
+        <span class="trend-badge">NEW BRANCH</span>
+        <div class="trend-meta">
+          <span class="trend-genre">Sci-Fi</span>
+          <span class="trend-read-time">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+            6 min read
+          </span>
+        </div>
+        <h3>Neon Abyss</h3>
+        <div class="trend-footer">
+          <div class="author">
+            <div class="author-img">VC</div>
+            <span class="author-name">VibeCheck_99</span>
+          </div>
+          <button class="card-likes" aria-label="Like story">
+            <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+            9.8k
+          </button>
+        </div>
+      </div>
+
+      <!-- Story Card 3 -->
+      <div class="trending-card glass-panel">
+        <div class="card-bg-visual" style="background-image: linear-gradient(180deg, transparent 20%, #080808 95%), url('images/quantum_choice.png')"></div>
+        <span class="trend-badge">POPULAR</span>
+        <div class="trend-meta">
+          <span class="trend-genre">Mystery</span>
+          <span class="trend-read-time">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+            5 min read
+          </span>
+        </div>
+        <h3>Quantum Choice</h3>
+        <div class="trend-footer">
+          <div class="author">
+            <div class="author-img">EC</div>
+            <span class="author-name">Echo</span>
+          </div>
+          <button class="card-likes" aria-label="Like story">
+            <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+            11.1k
+          </button>
+        </div>
+      </div>
+
+      <!-- Story Card 4 -->
+      <div class="trending-card glass-panel">
+        <div class="card-bg-visual" style="background-image: linear-gradient(180deg, transparent 20%, #080808 95%), url('images/project_genesis.png')"></div>
+        <span class="trend-badge">AI ASSISTED</span>
+        <div class="trend-meta">
+          <span class="trend-genre">Sci-Fi</span>
+          <span class="trend-read-time">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+            8 min read
+          </span>
+        </div>
+        <h3>Project Genesis</h3>
+        <div class="trend-footer">
+          <div class="author">
+            <div class="author-img">GW</div>
+            <span class="author-name">GhostWriter</span>
+          </div>
+          <button class="card-likes" aria-label="Like story">
+            <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+            7.5k
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Story Categories (Bento Grid Layout) -->
+  <section id="categories">
+    <div class="section-header">
+      <span class="section-subtitle">DIVERSE FREQUENCIES</span>
+      <h2 class="section-title">Explore by <span>Category</span></h2>
+    </div>
+
+    <div class="bento-grid">
+      <!-- Bento Item 1 - Horror -->
+      <div class="bento-item bento-item-horror glass-panel">
+        <div class="bento-bg" style="background-image: radial-gradient(circle at center, rgba(255, 0, 127, 0.15) 0%, rgba(8, 8, 8, 0.95) 90%), url('images/horror_cat.png')"></div>
+        <div class="bento-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/>
+          </svg>
+        </div>
+        <div class="bento-info">
+          <h3>Horror</h3>
+          <p>Terrifying digital campfire tales, sensory distortions, and AI creepypastas that will make you look behind your screen.</p>
+        </div>
+      </div>
+
+      <!-- Bento Item 2 - Sci-Fi -->
+      <div class="bento-item bento-item-scifi glass-panel">
+        <div class="bento-bg" style="background-image: radial-gradient(circle at center, rgba(0, 240, 255, 0.15) 0%, rgba(8, 8, 8, 0.95) 90%), url('images/scifi_cat.png')"></div>
+        <div class="bento-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+            <polyline points="2 17 12 22 22 17"></polyline>
+            <polyline points="2 12 12 17 22 12"></polyline>
+          </svg>
+        </div>
+        <div class="bento-info">
+          <h3>Sci-Fi</h3>
+          <p>AI rebellions, alternate simulation realities, and high-tech dystopias.</p>
+        </div>
+      </div>
+
+      <!-- Bento Item 3 - Mystery -->
+      <div class="bento-item bento-item-mystery glass-panel">
+        <div class="bento-bg" style="background-image: radial-gradient(circle at center, rgba(157, 78, 221, 0.15) 0%, rgba(8, 8, 8, 0.95) 90%), url('images/mystery_cat.png')"></div>
+        <div class="bento-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+        </div>
+        <div class="bento-info">
+          <h3>Mystery</h3>
+          <p>Decode hidden encrypted files and piece together interactive puzzle logs.</p>
+        </div>
+      </div>
+
+      <!-- Bento Item 4 - Real Incidents -->
+      <div class="bento-item bento-item-incidents glass-panel">
+        <div class="bento-bg" style="background-image: radial-gradient(circle at center, rgba(255, 255, 255, 0.05) 0%, rgba(8, 8, 8, 0.95) 90%), url('images/incidents_cat.png')"></div>
+        <div class="bento-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"></path>
+            <path d="M12 6v6l4 2"></path>
+          </svg>
+        </div>
+        <div class="bento-info">
+          <h3>Real Incidents</h3>
+          <p>Chilling historical paradoxes, missing files, and true urban logs from the dark corners of the analog web.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Story Timeline Experience -->
+  <section class="timeline-section" id="timeline">
+    <div class="section-header">
+      <span class="section-subtitle">THE MULTIVERSE GRID</span>
+      <h2 class="section-title">Timeline & <span>Alternate Endings</span></h2>
+    </div>
+
+    <div class="timeline-container">
+      <div class="timeline-line"></div>
+
+      <!-- Timeline Item 1 -->
+      <div class="timeline-item" data-timeline-id="t1">
+        <div class="timeline-badge"></div>
+        <div class="timeline-content glass-panel">
+          <div class="timeline-date">Episode 1 // The Coordinates</div>
+          <h3>The Void Shack</h3>
+          <p>Alex stepped into the shifting shack, only to find the interior spanning an endless digital plain where code flowed like glowing waterfalls. Suddenly, a neon window opened: 'Welcome User 00'.</p>
+          <div class="timeline-branch-choices">
+            <button class="branch-btn active" data-branch="A">Option A: Go Inside</button>
+            <button class="branch-btn" data-branch="B">Option B: Retreat</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Timeline Item 2 -->
+      <div class="timeline-item" data-timeline-id="t2">
+        <div class="timeline-badge"></div>
+        <div class="timeline-content glass-panel">
+          <div class="timeline-date">Episode 2 // Network Core</div>
+          <h3>Cyber Net Infiltration</h3>
+          <p>Lara jacked directly into the network core. In milliseconds, her consciousness merged with the AI. She could see every memory bank, every system, every human thoughts logged inside StoryVerse.</p>
+          <div class="timeline-branch-choices">
+            <button class="branch-btn active" data-branch="A">Option A: Direct Hack</button>
+            <button class="branch-btn" data-branch="B">Option B: Cut Power</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Timeline Item 3 -->
+      <div class="timeline-item" data-timeline-id="t3">
+        <div class="timeline-badge"></div>
+        <div class="timeline-content glass-panel">
+          <div class="timeline-date">Episode 3 // Singularity</div>
+          <h3>Accept Transcendence</h3>
+          <p>Kael stepped into the singularity beam. The cosmic strings vibrated, rewriting his genetic sequence. He opened his eyes and looked at the galaxy from the fifth dimension.</p>
+          <div class="timeline-branch-choices">
+            <button class="branch-btn active" data-branch="A">Option A: Ascend</button>
+            <button class="branch-btn" data-branch="B">Option B: Destroy Core</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Creator Dashboard Preview (AI Sandbox & Analytics) -->
+  <section id="dashboard">
+    <div class="section-header">
+      <span class="section-subtitle">CREATOR SANDBOX</span>
+      <h2 class="section-title">AI Storytelling <span>Dashboard</span></h2>
+    </div>
+
+    <div class="dashboard-grid">
+      <!-- Left side: Prompt Generator widget -->
+      <div class="dashboard-card glass-panel">
+        <h3>Simulate AI Story Generation</h3>
+        <p>Choose a futuristic narrative prompt below or input your own. Watch our AI story engine synthesize immersive narratives instantly.</p>
+        
+        <div class="prompt-box">
+          <div class="prompt-header">
+            <div class="prompt-status" id="dashboard-user-greeting">
+              <span class="prompt-status-dot"></span>
+              Story engine ready //
+            </div>
+            <div class="prompt-actions">
+              <button class="prompt-pill">Cyberpunk Detective</button>
+              <button class="prompt-pill">Haunted Space Station</button>
+              <button class="prompt-pill">The Glitch Paradox</button>
+            </div>
+          </div>
+          
+          <div class="prompt-input-area">
+            <input type="text" class="prompt-input" placeholder="Enter a creative prompt (e.g. Haunted space station, Glitch in matrix)..." value="Generate: Cyberpunk Detective">
+            <button class="prompt-btn">SYNTHESIZE</button>
+          </div>
+        </div>
+
+        <div class="prompt-output" id="ai-story-output">
+          Click "Synthesize" or pick a quick prompt to generate the digital stream...
+        </div>
+      </div>
+
+      <!-- Right side: Visual charts widget -->
+      <div class="dashboard-card analytics-widget glass-panel">
+        <div class="analytics-header">
+          <div class="analytics-title">Creator Analytics</div>
+          <div class="analytics-period">Realtime</div>
+        </div>
+
+        <!-- Analytical SVG Graph -->
+        <div class="graph-container">
+          <svg class="graph-svg" viewBox="0 0 200 100">
+            <!-- Grid Lines -->
+            <line x1="0" y1="20" x2="200" y2="20" stroke="rgba(255,255,255,0.03)" stroke-width="1" />
+            <line x1="0" y1="50" x2="200" y2="50" stroke="rgba(255,255,255,0.03)" stroke-width="1" />
+            <line x1="0" y1="80" x2="200" y2="80" stroke="rgba(255,255,255,0.03)" stroke-width="1" />
+            
+            <!-- Graphic Path (Glow line 1) -->
+            <path d="M 0 90 Q 30 70 60 80 T 120 40 T 180 30 T 200 10" fill="none" stroke="url(#blueGrad)" stroke-width="3" filter="url(#glow)"/>
+            
+            <!-- Graphic Path (Glow line 2) -->
+            <path d="M 0 95 Q 40 85 80 60 T 140 70 T 200 35" fill="none" stroke="url(#pinkGrad)" stroke-width="2" opacity="0.7"/>
+
+            <!-- Gradients Definition -->
+            <defs>
+              <linearGradient id="blueGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#9d4edd" />
+                <stop offset="100%" stop-color="#00f0ff" />
+              </linearGradient>
+              <linearGradient id="pinkGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#00f0ff" />
+                <stop offset="100%" stop-color="#ff007f" />
+              </linearGradient>
+              <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+                <feGaussianBlur stdDeviation="4" result="blur" />
+                <feComposite in="SourceGraphic" in2="blur" operator="over" />
+              </filter>
+            </defs>
+          </svg>
+        </div>
+
+        <div class="analytics-metrics">
+          <div class="metric-card">
+            <div class="metric-label">Reads Synthesized</div>
+            <div class="metric-value">142,504</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-label">Branch Rate</div>
+            <div class="metric-value">98.4%</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Community Statistics -->
+  <section id="stats">
+    <div class="stats-container glass-panel">
+      <!-- Stat 1 -->
+      <div class="stat-item">
+        <div class="stat-number" data-target="500" data-suffix="K+">0</div>
+        <div class="stat-label">Active Scribers</div>
+      </div>
+      <!-- Stat 2 -->
+      <div class="stat-item">
+        <div class="stat-number" data-target="12" data-suffix="M+">0</div>
+        <div class="stat-label">Stories Created</div>
+      </div>
+      <!-- Stat 3 -->
+      <div class="stat-item">
+        <div class="stat-number" data-target="4" data-suffix="M+">0</div>
+        <div class="stat-label">Endings Generated</div>
+      </div>
+      <!-- Stat 4 -->
+      <div class="stat-item">
+        <div class="stat-number" data-target="150" data-suffix="K">0</div>
+        <div class="stat-label">AI Story Prompts</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section id="testimonials">
+    <div class="section-header">
+      <span class="section-subtitle">COMMUNITY ECHOES</span>
+      <h2 class="section-title">What Readers <span>Say</span></h2>
+    </div>
+
+    <div class="testimonials-grid">
+      <!-- Testimonial 1 -->
+      <div class="testimonial-card glass-panel">
+        <p>"StoryVerse has completely ruined standard books for me. The alternate endings feel like gaming combined with high-concept fiction. The horror stories genuinely give me chills."</p>
+        <div class="testimonial-user">
+          <div class="testimonial-avatar">JD</div>
+          <div class="testimonial-details">
+            <h4>Jax_Digital</h4>
+            <span>Cyber Writer</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Testimonial 2 -->
+      <div class="testimonial-card glass-panel">
+        <p>"The AI prompt generator is magical. I input absolute nonsense like 'cyberpunk cats taking over the bank' and the output is a shockingly readable, high-vibe short story."</p>
+        <div class="testimonial-user">
+          <div class="testimonial-avatar">NX</div>
+          <div class="testimonial-details">
+            <h4>Nova_X</h4>
+            <span>AI Storyteller</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Testimonial 3 -->
+      <div class="testimonial-card glass-panel">
+        <p>"A masterclass in modern UX. The glowing dark aesthetic feels premium, and clicking different timeline options is super addictive. Gen-Z's Netflix."</p>
+        <div class="testimonial-user">
+          <div class="testimonial-avatar">RL</div>
+          <div class="testimonial-details">
+            <h4>RuneLover</h4>
+            <span>Beta Tester</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Banner -->
+  <section>
+    <div class="cta-banner glass-panel">
+      <div class="cta-banner-content">
+        <h2>Ready to Hack the Multiverse?</h2>
+        <p>Create your StoryVerse profile, join thousands of interactive creators, and publish branching stories that pull readers into another dimension.</p>
+        <a href="#dashboard" class="btn btn-primary" id="auth-cta-btn">Join the Portal</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Futuristic Footer -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#" class="logo">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+          </svg>
+          STORYVERSE
+        </a>
+        <p>A decentralized hub for futuristic stories, branching alternate realities, and interactive AI-powered narrative experiences.</p>
+        <div class="footer-socials">
+          <button class="social-btn" aria-label="Twitter">🐦</button>
+          <button class="social-btn" aria-label="Discord">👾</button>
+          <button class="social-btn" aria-label="GitHub">💻</button>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <ul class="footer-links">
+          <li><a href="#trending">Trending stories</a></li>
+          <li><a href="#categories">Explore Categories</a></li>
+          <li><a href="#timeline">Timeline Nodes</a></li>
+          <li><a href="#dashboard">Creator sandbox</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <ul class="footer-links">
+          <li><a href="#">API Documentation</a></li>
+          <li><a href="#">AI Guidelines</a></li>
+          <li><a href="#">Author Monetization</a></li>
+          <li><a href="#">Security Protocol</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Newsletter</h4>
+        <div class="footer-newsletter">
+          <p>Get notified when new timeline realities drop.</p>
+          <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Subscribed to frequency beam!')">
+            <input type="email" class="newsletter-input" placeholder="Your communication node..." required>
+            <button class="newsletter-btn" type="submit" aria-label="Subscribe">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 STORYVERSE INC. ALL CODES SECURED.</p>
+      <div class="footer-bottom-links">
+        <a href="#">TERMS OF SIMULATION</a>
+        <a href="#">PRIVACY ENCRYPTIONS</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Premium Glassmorphic Login Modal -->
+  <div class="login-modal-overlay" id="login-modal">
+    <div class="login-modal-box glass-panel">
+      <button class="login-modal-close" id="close-login-btn">&times;</button>
+      
+      <div class="login-form-container" id="login-form-section">
+        <h2 class="auth-title">ACCESS // <span class="glow-text">PORTAL</span></h2>
+        <p class="auth-subtitle">Verify your credentials to enter the simulation.</p>
+        
+        <form id="login-auth-form" onsubmit="event.preventDefault();">
+          <div class="input-group">
+            <label for="login-username">CREATOR IDENTITY</label>
+            <input type="text" id="login-username" placeholder="Username (e.g. CyberScribe)" required>
+          </div>
+          <div class="input-group">
+            <label for="login-password">SECURE KEYCODE</label>
+            <input type="password" id="login-password" placeholder="••••••••" required>
+          </div>
+          <button type="submit" class="btn btn-primary auth-submit-btn">ESTABLISH LINK</button>
+        </form>
+        
+        <div class="auth-footer">
+          New neural entity? <a href="#" id="switch-to-signup">Initialize Profile</a>
+        </div>
+      </div>
+      
+      <div class="login-form-container hidden" id="signup-form-section">
+        <h2 class="auth-title">INITIALIZE // <span class="glow-text">PROFILE</span></h2>
+        <p class="auth-subtitle">Create a new decentralized writing node.</p>
+        
+        <form id="signup-auth-form" onsubmit="event.preventDefault();">
+          <div class="input-group">
+            <label for="signup-username">CHOOSE IDENTITY</label>
+            <input type="text" id="signup-username" placeholder="Username" required>
+          </div>
+          <div class="input-group">
+            <label for="signup-email">COMMUNICATION NODE</label>
+            <input type="email" id="signup-email" placeholder="email@domain.com" required>
+          </div>
+          <div class="input-group">
+            <label for="signup-password">CREATE KEYCODE</label>
+            <input type="password" id="signup-password" placeholder="••••••••" required>
+          </div>
+          <button type="submit" class="btn btn-primary auth-submit-btn">REGISTER ENTITY</button>
+        </form>
+        
+        <div class="auth-footer">
+          Already synced? <a href="#" id="switch-to-login">Log In</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Core JavaScript -->
+  <script src="app.js?v=4"></script>
+</body>
+</html>
